@@ -1,0 +1,116 @@
+{
+  "plaintext": "{\"version\":3,\"exportedAt\":1712345678901,\"passwords\":[{\"id\":\"p-1\",\"title\":\"Bank\",\"username\":\"owner@example.com\",\"password\":\"S3cret-Passw0rd!\",\"url\":\"https://bank.example\",\"notes\":\"legacy record\",\"createdAt\":1700000000000}],\"contacts\":[{\"id\":\"c-1\",\"name\":\"Ada Lovelace\",\"phone\":\"+15550100\",\"email\":\"ada@example.com\"}],\"notes\":[{\"id\":\"n-1\",\"title\":\"Recovery\",\"body\":\"legacy note body\"}]}",
+  "vectors": [
+    {
+      "name": "A-universal-v3-600k",
+      "secret": "SecureVaultPro_Universal_Cloud_Key_v3",
+      "iterations": 600000,
+      "shape": "iv.payload",
+      "envelopeBase64": "eyJ2IjozLCJzYWx0IjoiM3hoVU9OT1FPYlFzRy91akYzKzlEeWFVOE9HVVo3cXVBZG1FTG9qUFpWVT0iLCJkYXRhIjoiaG0wZjkvdjdhbWZPYlBHWi5ZSk1kMmlqRTRhekw0OENNK0Rsck83dHN2c0F4UXAxSkpiRXZzei9Hcks3aWtiZ0pnQVhrZjhiOHZqSmJIa3lGQmEzWkZMa0dJYkVDMUxwUDNTSmE1V284OHhWWEpaUjZySGJsSExnbUsxemZkUVlhSnBKc1pjdm5PQTUrUEZjRWtaNmxkYWhtaFBXZFNWSnJGSVJxZEFvMXNXbk5IdTg4RTBXbkhIeXppakwralNJZG9xSVlvN3dxdXdDdzloVitMTEYvak9rbi92YldHY0E0dS8yRkZtSm8wWHNNamUyM2R2eVRQMWRqcWZudVUvRStTZFB0aVN4SEZBSmlkSit3amRzWnZ5ejkwek5uSGE0U1d1SGtRRzR3WnNXYm9Yd0F1SlY3N0kwWUVlbDcyOG9zT1FaNWhscDV2eG5vaFNndjJEZm5OR0IyZUJrUVMrME1WVW81azZNWnYvMHBFYUtEZFhUOWtXeEpJNFoxb0xHQWcrL09QeUNBdGNwL1dMRTJPRXZhU2d0V1dHcXFRMU1QRFNxYjk3clBTTUlsTng1UENVMENKdVJDNUhKa0crUm9KOUhsWGthOUltZ1h0cVFaZndNSjhsbDdyZ1V3d3ZkaUN6WHNVVW5jLyttUnBCemd1M3RTZWtHRzZ3R0FZL2t2cVlXTmQ2Qnd3V0diQVI3emdtRjBHaTN0eXIyK0IvQmpoNjdHdGc9PSJ9"
+    },
+    {
+      "name": "B-universal-v2-210k",
+      "secret": "SecureVaultPro_Universal_Cloud_Key_v3",
+      "iterations": 210000,
+      "shape": "iv.payload",
+      "envelopeBase64": "eyJ2IjoyLCJzYWx0Ijoic01PVE5lbFNNaitTTlZWNDhMTDFkOVV4bExTUUNGUStIc28rVlpJWm1TMD0iLCJkYXRhIjoiSUN6SEZxMEFPcllxVkFNVC43cGhqbWZVMU5YR1ppYnJNeXhNRGFFZkFKY0plc3pQNnFIWDZsN0RqRGNvN29xdkpKZDZGcWlzOUUrNmRIYXg0bHlLMDZzb0lpUktmeEtRWFFKOTJvOTZ5UWFvSENzTDVlb0o1TjlOcHBrd0xOUTUxaXR6ZTdRenVXTk56NDF2RU9nWVFRelhyeVNNdGFlQzRuTHRVcVcwbTZCeWp5Q1hWWEI5Y1huWmVpanliM3FvY2grOU9CSTVUUDQ0ODdaQThxNko2eCtsVHR5eWhBL1N3Nmk3UDZSY1JBSVYzZ3NVcm9vd2g5TGZnRFYyUkhrRWo1UmZEaVdkSWUxY0F2cFBaSW5QU3l2aU5FWXB6a1hnK1p0NllFZ1ViZ2JEaVgzTFlDaTBVVXJNazlxSlVmTlMySnJtdXNiOXBURDlZek56SVJySXpNK2U0Szk1TjZrZmlibHVrUXhUT1FWNmpOSDdiNExraEl4TmFUZ3RkcktrUU0wcE5kR2N5ZjYwZjFEbHJ6VG1QSkRPajM4a0N3d3lmdHBSSTNYUzFVQmhySi9XdTVQc2hqSldMNnVHbGlsS0R5S0N0RUNtMWR4ZEpYbCtXbWdnTktHNW5qdGUrRlJTZnNMWGlPVGs3em8vQXpnUk5NeDVtOGNZcWNvRHREaUN3eWdURzZ6VGIvY3lIQlpsMTY0MExGRnpSVzNuV2RtZzdmUXBBUkE9PSJ9"
+    },
+    {
+      "name": "C-universal-v2-120k",
+      "secret": "SecureVaultPro_Universal_Cloud_Key_v3",
+      "iterations": 120000,
+      "shape": "iv.payload",
+      "envelopeBase64": "eyJ2IjoyLCJzYWx0IjoienpQcHBPN0NsTC9wYVM4UGswK2I0QUpmMmg1REo2dFZKZi9Mays5QU5JRT0iLCJkYXRhIjoiaTAxcDVHc0IwalpZTjFRMy5mUVIvWkNKSzRrRXY0Vkx2TXNkTUl4RlhhbC9zVWZjdVVHSnZ2bUR1RG9BbE9FUU9Lc2pUdERCTS9SYzJzYmZpYitzMXR6VTcwNHRXVmo3czdScjlXMldRYjE4M2xORnNWUDYrcWJzcWtuanlrbzg1cmlJZHl0SUlETHlnVWdrS1NiUmlwSEpicFlVRnJRd3BhWVcwb2ZmTWZNYmJ3M0lqTFV3MVhnSU9FeXhBbk5aRkx0UG5FUUZXMzN2VHhxd2NCWUFhclB0RDJESFl4cHBpZ01Pd3ZaY2Z2d3ZOK2hZei9xTVdWbUdJRDc0ZFdEYXJTU2dJVDJTOTZuMzRKaGxNZzVweE1KU2ZXaUlXY2dDQXVUTm8ySDZoNGNoQ1Q2STVsa01zbzdGRy9kTTRDUkp2WVhjSUtqOEVDRkVtNFA1Zk9zYzk4VnB0T0NVSTc2YTZCd0xaSUdjdXArT0pRamdWQ1JYTitOeEhYemYvVFhSS0N2SHpuQVlkdC9mcENQazcyY1JHTWRjYTIyaVpVaWJkUlFReU1Kb2FSSVVvdm9VWDJUUzNaamNrVVNJUVhJZjZmajFwT2dVUVNTQXdFOWFFNklITzNtWVJOUmFJUHNLWmNIVk9paXNoYm83UTI0bENrVFVyQTdSL0RwTkZNUDdVbDVyb1hHekw0T1RyUWtlV1RFeFBaa3l2ZzNXWkVkTFVVcGJ0RFE9PSJ9"
+    },
+    {
+      "name": "D-passphrase-600k",
+      "secret": "correct horse battery staple",
+      "iterations": 600000,
+      "shape": "iv.payload",
+      "envelopeBase64": "eyJ2IjozLCJzYWx0IjoiRHptOUlEbHlGYU5BY2tJTHZqbXlNT1VjSGhoSWVTTThNVTFiaGIvSWozZz0iLCJkYXRhIjoiTzJYaS9ZZTRnM1Fud0FLTy4ySVRVRnVKdCt1VDEyTGdmdnV5Nnd0dkQ2a2oyR3VIVHdMUHZPeEtpanhrYzhyNVYvdGpxaVlPeXpuQW9hTXVoL0NBWW1Sa1NZUTA5V2UreitLVUhhQXVTQmNJTmVpZTljRTk4NjlOb2JYQmN4c1dMRXpBM1dodjBKRW8wL0hsWXdWZzFubXdUMjRORFljWk95Z3dWUWhlMXZIMzlLMnVIT1dVdmJaL1dPVjZ2YXpFTVRvZk03d2J3c3Myam94a2U5M1ovU0Fka1RXYTh5NUdZb29uT09GWGtxSVFKR212cTBwUy9mOWlKZkZqaEgvS2x4NWFrZ3JTMFF4OXVXQ2Q0WG1vWE9MY3ZzZy94NEE3c1ZFemZYM0dDSUpJY0o2Ly9Rd3p5emxLeHkzUTlUYWdud2pPVFhYV3B2em0yZGZtSUFVcUxCdytEQVFEb0pXSE5YUjBxSU1MUFRXclF3R2RLazVJTVI5MmZWYk5EbFNtUmdVVGRwRmE4Z0U5eFRLS2lsWUFVdWpQR2VxWTNZNUliUEw2NXpFcU93WXNBcTM3ZjIzY3BRcVFCN21sMDJRanBwaWJ4dEk5UWU2cWNYN0hkMUdYcVZaVFk0ZmJhL2hXbzVLN3JTMVZmYlZEdVhRdGI5eldBVzQ4YWJxQndpUUNkZUVySDUvM2pMSDZqTkpzUHJoeEd2Mmw5Ri9pZEhDU2l4NzB2WHc9PSJ9"
+    },
+    {
+      "name": "E-email-600k",
+      "secret": "owner@example.com",
+      "iterations": 600000,
+      "shape": "iv.payload",
+      "envelopeBase64": "eyJ2IjozLCJzYWx0IjoibklZT04rQmdIUkRqSldYMlA5c1VvRXNueUpMVW1HVU95V1J4a0dDYlc2Yz0iLCJkYXRhIjoiMEVrLytFbzM3anNHRlA3NS5jbUFxS3RiQlNuUE9FYWxTQm11NXg5eGp6SnUxUlV1TXBsZmNwSVpxOTFmdjhnTW5UTzJ5UVdWdUVtS3huSE9lRS8xTE1jdlFTYU9lSjhRaUUzNTN0azYyTUhRU3BFV3Fka3k0d0w3RFhVNGZuRHFuUXVlVy9rZldvbk1UQzJpaEEwTW1tS0FmbFQrcXU4Ti9hTkl1eXZSalZMdVFOd0lta3k0Nm5hbmZZQjlqSy9LUWdxSFBLUktjKzRzeTNLbllsQmJrYk13b1JaekE0RzRNNDFtdThsK2lnSUIyZlNZbFNuUGV2c2kvY3VBN2J4UFZJZ1VkQjR0MGRkVVg2bEZnR3pJVW44RkZCNTEyNU93aW0ydlNTQkJGZ2dTQ2oyRGcyQnBMcHBaUG5mN1BrcEo0dEJWMFplN2E0RlZvTWkvYTdEYlVBdXZrMURrbW1KaFN1a3JxOXJCb3o2cUE3cUR6OGNDc0VxLzhRekFJZ2c2T2t3S3czbXpKSGNjTXRNM1cvMFNCR1MzTWdjakZKNDN6VU5ZKzA0dyttMWFOeTk1cVBDN2tsbjRWMkR6c2dwazMwVGc5NGdGdFkrL3BycnI1azFWZlhIZlhKVXdIclBOREJKSm0vbzVrQWhWMzFoSHVkTHdTQ2ltNFQwN3pJSjlUc3d3MXYzNE1MUmgzUzMwMjlXM2V2d28xanpxcFNDU2tsWXcyclE9PSJ9"
+    },
+    {
+      "name": "F-universal-v2-tagged",
+      "secret": "SecureVaultPro_Universal_Cloud_Key_v2",
+      "iterations": 600000,
+      "shape": "iv.ciphertext.tag",
+      "envelopeBase64": "eyJ2IjoyLCJzYWx0IjoiTzFTbUt3N3UvdHE5UGxpM2VpRmdpYTE4Q3FIS3VPS3lra0FjcEFLYVNLMD0iLCJkYXRhIjoiODY0MmQ0bUEwU2oxdzFTUy5TMUYzNFBDQ292OHVZTVRrNkhZN0ZaZFM5WTFaRUk0dkJsdGhkQVNQNS9maWxlMVF0QzlVUHZwb3MwM21JdzkxSjh3NURKeUxvZWZXZlhDZnh4Y0dvazBuRVRuaXdIVzBhWTNROGFxOFBVVGlvWjhEcGsxN3d0Y1ljYW5kbGxsekdESFZreEhZL0FKZnFjL2ZuSUNmR0J2aTlzbVI5OVJzNk9rQ0JKSnhPa24vcEFvTzhyWmY2Zkd6RHNHRGRjLzRTRVFPNCsrT0ZOOWNEZG5ia1B4cVdGaWRzc1FBSGJWMk0vZnRpcXBtbnpIZS9WbVNUZlhiemRWL0VYZTdjSlpweUo2eWFDb3Q5RVU0eDAxL3NTQjFYUWxKZFBkNThnZzRZblRhK2swWEJBK0ZMSDA5RmYrSHEvemVaSlZoTk1xT29pS2piNnFsMytvWkJHUHNTbS9QNUo1MHhiZkZXOVBPSnNRamM0ZUtDSVVoQThwWi9VYjFXQWZlMG1FejB5bmtUc1dHQ1dFcUYzSDQrcno0QlZyQml5b0s2SHBicTRkaE81ZHBCaG9YdURxNkRoY2RlNWc1VWQ5K05NcDZMMndIekc5aTFqSXRUUmgvM2dra1VOZG5mM0g3Sk9HR0pMbGZtQ01FUWNPSzNlT2FnTk5odEZWWVV5cVVwV3IzcW5sby5FVFFvWUU3eVRCeXlXczB2dzNsRXNBPT0ifQ=="
+    },
+    {
+      "name": "G-universal-v2-swapped",
+      "secret": "SecureVaultPro_Universal_Cloud_Key_v2",
+      "iterations": 600000,
+      "shape": "iv.tag.ciphertext",
+      "envelopeBase64": "eyJ2IjoyLCJzYWx0IjoidTMwUm1nVFNaekU4VDAvSUMvZks2cWJnV3YxZ3BEaXdRQTZxSGhHcUhBbz0iLCJkYXRhIjoiQjQ1OHhOT2hNSmJSZ3p6eS5RUG5XbjBneGZKMnRFTjR1NzM0U0Z3PT0uOHA3L0pWWFpBT1QrZzZjc1ZaZEs4aWs3Q3N3Nnc5NWpkanZkWUY1QW5Ha0RzYXJlbEFremNuR0VUUHZ6eDljM0ZpdXRqV2p1K0N6UUQ5cFhWR3lrcTRhQkJQVHhJOGhRVXFnUDVycElHcHhRQkZkL0xtMVo3RjUyektRSy9lSzhYbGxkYTBtYXpoWFpPS01lWVRaSlAzZWhQYmF1R1gxaWdzTUozT2VNM0UramlEVkkvWmR4dklDOW10SEtvTEtzT0E0bGpIVTdtYythMUhMR1ltbzZ3dDkzSms0djZic0NiTWEwQXdRQitCbmFOQ3BVQ3FaclRqV2ZJaStvOS90VEI5cVpUWGNxUUV4SEp6cTNRVnk4WkdoVTFhUUV6Q1B1bnEzTHhKdXBva08yMUgwZytqVTZlcjlBWjlwQ0FIZHRpTE9KbkJOdnFuZ0tlSTh4Y1BiTXA5WmxnMFg5OC9rQkk5Q05zRklkcGI1RFZibUczNjVnM0pFUnNQb1Y2Q21ZNUVRNFIyUTEza2YvWSt1NkZ2K05zT0NUTjdsMVBydlc3bkZZQjB5YXNEbHFmZWkxMHhNYnZQb3JIK2htaERGYWZpZnZ5UWlmQnNXUTloV1V2cmxtVHBBY052Nm1xMzBlbDFibXM1TGRXTFhreWVrM0VkOXZNeWtJaFhnU1A4VzAifQ=="
+    },
+    {
+      "name": "H-universal-v0-wrapped",
+      "secret": "SecureVaultPro_Universal_Cloud_Key",
+      "iterations": 600000,
+      "shape": "iv.payload",
+      "envelopeBase64": "ZXlKMklqb3pMQ0p6WVd4MElqb2lka0psWkhCdWJHRnVObEY2YldjNWREZENNemMyTjFjd016WkVhalp1Y1hadE1uZzNhVGR3UlRkbgphejBpTENKa1lYUmhJam9pYmpCU05HdzVTbTAwWnpWWUwxVjZWQzU1THpNdmMwTTNkRGszYVd0R1RuRlhWaXRSWkdWMGNuUXdRMWhECllsYzBUMWRhVkRWVVlpdE1XVVp5ZWxadE9GVjNaV1JMVTBVNU9GaDBhR3hHUkZCNEswWk1hVEEzTDFvM2FDdElOSGhLWkdSUGFXZEkKY2tWMGJVbEJlWEJuUjJNMU5uaFdNV1ZGVDI1Mk5uUk1XVEIxVjFGc1FqSllUVk5uTUhveldFMVlaRFpuV1VORVVFSkVSVFprVEhacApUR2RLTUd0UmNXOUliMnhCUlVoc0szSmxiSGw0ZEhaMlZESjJaa28zVUZoQ1ZrOVdOSGRoTWxKalIxUmhhV1pWY0VoRGQwWmlkRmNyCmNtVkxaM1ZOWkZSV1JGQlBlR3htT1VWeFVFUXZaa2hhUmpSTllVbzRaVlpoU2sxM2RFUnNkVU4xU1V4UGJHZHVRalJqY1hwTlNFYzEKVmpSQk5reHFZM2RrVURCNFNWTlJaMDVpZDJ0dVNqTmpUWFZvTmtacGJXSnZZakptVkhGRFVtSndjVWQxWjBSVU9WZHZaaXRCTDI1SApkSHAzZFRGcGExQktVRXBXWlM4eWN6bEtVU3RHUldFNFJIcEpabVkyYkRnNGJuTTNPVVkyTkdOd1YwaDFRbXQzVDJacFMwUXJRako0Ck1raE9TU3R6ZDBOb1dXRk9UVTFHSzBSRU1sRnJNV3BTYzFOQ05FeEpabmxQTHpSdk9Vc3pRMEZDVDJ3d2MxUktVamxEWWtaVFdHSnUKZVVaR2JDc3pWekZIYVdZclRVaHBaRTluVW10dVNUTldlRzV1YlVkSFFUazVTbFF2VUVGa1JISklXRzB6U1dSRFNGZGlNRWw0YkU1UgpkWFZwUWxwdGExZ3lTMHRuUVZWblZIZGFWMEppTmtFeUsydG9NamRyTTNSWFJrSTBUM1FyTVV4UGVGRnJTVk5XV25jOVBTSjkK"
+    },
+    {
+      "name": "I-universal-v1-600k",
+      "secret": "SecureVaultPro_Universal_Cloud_Key_v1",
+      "iterations": 600000,
+      "shape": "iv.payload",
+      "envelopeBase64": "eyJ2IjozLCJzYWx0IjoiMXNLbkpudnkyUXpuRmg5c1pDSVlScWNGM1dRcTdlZkdYeERzSVg0Qk9wMD0iLCJkYXRhIjoienM4b0pLcHBUQmxRYk1iby5wNHZCbXFmdDdtSGVycmpWQS9NQmJ6elBLeVNtMzVhamIyYzc4WkhyNzh3WDZJeEZCZFVya3BWNU55bVk0LzZrVTZ0djRpRHdpNGxreDJsQWZraWtZN0krMzI2NE0ycjdFVWdhdFlIRnA3MDdTbnZtNHgzL04rcnRVeWMva2JqYlFMNXVHcGhzSUJ0YVVlbHZFRXpXcGlrb2IxcVVsMlRLd3J1WThBa3RzZEtoS3U3Zk5nN1dUSldONFFIaEcxQUM0aHQza1BvaldEV04rUjBNYmVhR0RESmdQTmZ5ak10SHlWTHFCR1lmcjBWdEtTVzVVUlBMV0kwOTFUSHVxTDZyd1I1ZjN4dkxBdWV4VkUyNUZWV1NKNlc3N0R3NlM1Q1ZlY3lSRFgzQTdaZ2tpYXJwK25uL0ZZWkhWVUJvOStOd0t3cm9CMnhVV0pOUGRsWktWRGpOc3FxT083Q2x0WGFJTVQzdytpR3RvU1g3TTBUSmNPZ1N0ckJMd0I1ZytrejROMnpyeDBQc1FGazNQSXFQNG4wSDhhSGMyTzM1aXhaVlpra0FwSHc0YUhGYVZ3emxBWGU2ZkVJbHp6cXQrV0QxalB3cjVRNDdoOUtudGpNS2lZV3JuWHAyYk1WNS84eUV0ZW5TVE1ERi9tRWlOYmVtU080TEUyVjNLeVhmdlhPcjVNbXR3d2VUeDN6UjgxTXlKREtPaXc9PSJ9"
+    }
+  ],
+  "writers": [
+    {
+      "name": "W1-web-companion-16b-passphrase",
+      "writer": "Blogger web companion (secure_wallet_web.enc)",
+      "secret": "web-companion-passphrase",
+      "iterations": 600000,
+      "shape": "envelope",
+      "saltBytes": 16,
+      "saltBase64": "XPqf/hxW5YMcV7uevyQcpg==",
+      "data": "EVr37cRzx7JBxKOl.HIU6QQkEg16SR8FbuxnJiyDarGlAZ9abqloKmmX0rHZpaxFOKxeT5sUEc5zId+YfbxMTFU/pO2hJF7BVv5bWlRewujPrValbPy0RF+xQooOnCXOdFizVn62Py0ESAcB7/HbnhrhKjm9glOt28okkPdPy8YX1OkvNRO5tYm6QtbGQ9a4ZrtCuLGfWnk+rDE+hCs5fN9InkYB3RvKPAleuv3shcuNnVyHRCYD7+2qIRPZInUcTRxb4d2WUh9FJr451RkfV5hGsGp2XIpt3rwW1aw8iVcZpMDj+lhIorsr9TifuMceXlpGwdQHMA4RLjhvTrLEeIUdfc98YUpHdROGZNxMuxIhQYyRYCDbZ5Esitfh+Ce4U2ytsB+LrqBcCtLDzg+vIiwWaZBxbqmH/KCrlYMVjhuX5y0HMCBXufTgR0ixi7owm9C1WASMERYgw4DJ9NYJAm27auyooSyzquamE9YRPYaJk3gAFi4mt6KjLud4ukuJRxG8tgXkQm15rkL9E/bB+Y/zP+kmNIlOr0MLTOA==",
+      "note": "raw 16-byte salt, as crypto.getRandomValues(new Uint8Array(16))"
+    },
+    {
+      "name": "W2-web-portal-keysalt-email",
+      "writer": "Web & Mobile app / portal (bare iv.ct + key.salt)",
+      "secret": "sharyar1670@gmail.com",
+      "iterations": 600000,
+      "shape": "bare",
+      "saltBytes": 32,
+      "saltBase64": "9ipYd+Ge9IbBYCnVfnbpmjyHnAq4HJQu8RPywg19jXM=",
+      "data": "fFUqMpjTB1lTPCTR.5iFLHjpPajH3u72wvcHZfT+ENjmbQOwLUh4XS9K4Smoc1PckpnU6QBNYcjrAH9/P2CXmt02S6r0DyCcx/XPCFR1RXDKJ7vLiRZV776NGVrmSKyaS7XtVOViliOE+UUEisfDG5s+MJiCdDb23nX0i2fyuis3kmU7569qr6lKQ93rQimEHo106GaoRO1Zgt2tLcFTFe5n0n13fifjB+SkWh5nil5qzeSZsFGNpguZVIDIx7thoUCsUOopbQR6mel1OoT/yUE7vxBMrzc+EAdpKOPXBRYMrbvJUYTQdUKqQ2GDcTmIb0E4oqwUwLiQHFOPqbGJ1h2kgH+/fpq3AgIO2rSrbhvef5hefNwZWtj8ntfwrlqF5eSJS1ucvjZTIx3/iISsQiJjAkrvg9ccrT7N55NfdjVNbgfG/sJhjwtbD8OmytKP/OkvrtUV+lmA8IJ/9rs0dW9AjxnYV1FNO6dW2CI/thCicCqpUqfae17vZCXtURXqNDRQsVavKihFFh1qiRbtNeTlpfxADCBrWggAuvg==",
+      "note": "salt stored separately",
+      "keySaltBase64": "9ipYd+Ge9IbBYCnVfnbpmjyHnAq4HJQu8RPywg19jXM="
+    },
+    {
+      "name": "W3-password-protector-keysalt-accountid",
+      "writer": "Password protector (bare iv.ct + key.salt)",
+      "secret": "118273645091827364509",
+      "iterations": 600000,
+      "shape": "bare",
+      "saltBytes": 32,
+      "saltBase64": "n58vevawTJ02E09SHFs4+BvI320O7nNMAfRVWa3jdPA=",
+      "data": "Fx0k5c/RkeG+1ifg.tFrPWxqVThy75Ani1r743+KgdIwX0DkwkfBDOnM3bMHhHCJSh7Xcvj6cmUrWMc7UtrL+1fuUevuhHz4Ec5EXkrC9b5pDMVAWoK9hYRah0G4nciWcRw37bqCSZx2aI3CCtUVVSJftrVbwEGJcbRs9bFH4ijqBPJ+a05K6iY8Y28pYVnUABEgK8cZ8eGwk1shMnf1fYoQnwjZerm9e7TB8UGIVuMK5H3KEhJBaLEsUTOmEaLy0sl5VO6S/Aa7cFM1Yn0lAxYrMFekcEK2f9sRpoHGMEYIpWNtHoFYfFgkG333RET+PqWQ2zW25mENgFcRYDryD3PRyDR2rZpuO+b1rs/yJlz3xSjTFVwx4PNI/d83x5JNJMfAnKAaoPPKTNsUI9LEgKYt1wEKYdZMqagNJBi5EhNiuEZgYwpmUhSBNvsyj+7ucBL0rbP9cOaMuF0kWWwKu98Y/q8iJHp2zxQ170QG0zVEDMckmidfjXw3Suoy8IBsB+nhIl8CUimyzA1X4+7BEYOBSFwmKEvyxqvbDFQ==",
+      "note": "salt stored separately",
+      "keySaltBase64": "n58vevawTJ02E09SHFs4+BvI320O7nNMAfRVWa3jdPA="
+    },
+    {
+      "name": "W4-original-app-universal-32b-600k",
+      "writer": "Original app (v:3 envelope, vault_backup.enc)",
+      "secret": "SecureVaultPro_Universal_Cloud_Key_v3",
+      "iterations": 600000,
+      "shape": "envelope",
+      "saltBytes": 32,
+      "saltBase64": "IC0lkZLtK9qXu9YBvxxc8hUt+A/DGE6eR57vTX8E4Ds=",
+      "data": "jsFQpNHckEUXXhIP.EOTzNt5vxh2qVEAdjoWGAR9g68qXoCrjmSw2p1VVNZtnh2H8KoLfUAeengvSlMaOCnAt7LgBTyZf8lWUgKIF317/+NSCEDF+Akr0ZkvU8l1lPppdgXijI0A90ZdGcNFwdcFvA9ExJynlZGlU/iwIcnnnG3dX3gvlJFgWkkjQzjYyeHzSIfMKRoe7qny5nKCJyS3GUWwsDpP+5797Rz5O/eYsW+35htweR3b8JgW7ETeE3mQEWCjTVww0v2JHi572ZfC/2QSn9XPoDHhvSXq4PveKLlznbWqSJjOPhVJuri7f97JPkuAS8+OCzL2JUluhdvBWVuDWMds2H9GPF4jeKlkVxOGQgKR73Z5t7+ENCytOEfQHREklk6E7IpCfjWPWgLtSpPIQ4w372ajKPInNXitAR+mNA/zYAhHoVbkEQ0d9Nrx92x4EP50cOzw8Y4FC0YvC7htoRfOQxb0+wJiI46zSX0l8a4TR6h4cVU14DhBLmS1Po0Glqj53Wy14e+twMD28qEXXuEsqQooGzCjGPA==",
+      "note": "the slot Drive holds today"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SECURE VAULT PRO</string>
+    <string name="autofill_service_label">SECURE VAULT PRO Autofill</string>
+    <string name="developer_attribution">This app is developed by Sharyar Sohail</string>
+    <string name="default_web_client_id" translatable="false">securevault-web-client-id.apps.googleusercontent.com</string>
+</resources>
